@@ -58,3 +58,23 @@
     srcset="https://raw.githubusercontent.com/marialuizatech/marialuizatech/output/pacman-contribution-graph.svg">
   <img alt="pacman contribution graph"
     src="https://raw.githubusercontent.com/marialuizatech/marialuizatech/output/pacman-contribution-graph.svg">
+
+    
+<p align="center">
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/marialuizatech/marialuizatech/output/breakout-dark.svg"
+    />
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/marialuizatech/marialuizatech/output/breakout-light.svg"
+    />
+    <img
+      alt="Breakout Contribution Game"
+      src="https://raw.githubusercontent.com/marialuizatech/marialuizatech/output/breakout-light.svg"
+      width="100%"
+    />
+  </picture>
+</p>
+
